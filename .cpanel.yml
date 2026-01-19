@@ -1,0 +1,8 @@
+---
+  deployment:
+    tasks:
+      - export DEPLOYPATH=/home/gorditok3/public_html/
+      - /bin/rsync -av public/ $DEPLOYPATH
+      - export DEPLOYPATH=/home/gorditok3/web_gorditok3/
+      - /bin/rsync -av ./ $DEPLOYPATH
+
